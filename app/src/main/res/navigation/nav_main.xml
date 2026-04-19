@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/calculatorFragment">
+
+    <fragment
+        android:id="@+id/calculatorFragment"
+        android:name="com.example.authapp.presentation.fragments.CalculatorFragment"
+        android:label="Калькулятор"
+        tools:layout="@layout/fragment_calculator" />
+
+    <fragment
+        android:id="@+id/listFragment"
+        android:name="com.example.authapp.presentation.fragments.ListFragment"
+        android:label="Список машин"
+        tools:layout="@layout/fragment_list" />
+
+    <fragment
+        android:id="@+id/weatherFragment"
+        android:name="com.example.authapp.presentation.fragments.WeatherFragment"
+        android:label="Погода"
+        tools:layout="@layout/fragment_weather" />
+</navigation>

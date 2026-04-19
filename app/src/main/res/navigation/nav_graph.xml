@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mainNavFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.authapp.presentation.fragments.LoginFragment"
+        android:label="Авторизация"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_mainNavFragment"
+            app:destination="@id/mainNavFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/mainNavFragment"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:label="Главная"
+        app:navGraph="@navigation/nav_main" />
+</navigation>
